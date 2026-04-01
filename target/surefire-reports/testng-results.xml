@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[No of rows in customer sheet  5]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000004037    Customer-00000004037]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000004038    Customer-00000004038]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000004039    Customer-00000004039]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000004040    Customer-00000004040]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000004041    Customer-00000004041]]>
+    </line>
+    <line>
+      <![CDATA[No of rows in supplier sheet  5]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000006237    Supplier-00000006237]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000006238    Supplier-00000006238]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000006239    Supplier-00000006239]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000006240    Supplier-00000006240]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000006241    Supplier-00000006241]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-31T21:24:28 EDT" name="Surefire suite" finished-at="2026-03-31T21:26:43 EDT" duration-ms="134392">
+    <groups>
+    </groups>
+    <test started-at="2026-03-31T21:24:28 EDT" name="Surefire test" finished-at="2026-03-31T21:26:43 EDT" duration-ms="134392">
+      <class name="driverFactory.AppTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:driverFactory.AppTest@7a4ccb53]" started-at="2026-03-31T21:24:28 EDT" name="setUp" finished-at="2026-03-31T21:24:37 EDT" duration-ms="9071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="customer_test()[pri:0, instance:driverFactory.AppTest@7a4ccb53]" started-at="2026-03-31T21:24:37 EDT" name="customer_test" finished-at="2026-03-31T21:25:33 EDT" duration-ms="55363" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows in customer sheet  5]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000004037    Customer-00000004037]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000004038    Customer-00000004038]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000004039    Customer-00000004039]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000004040    Customer-00000004040]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000004041    Customer-00000004041]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- customer_test -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:driverFactory.AppTest@7a4ccb53]" started-at="2026-03-31T21:25:33 EDT" name="teardown" finished-at="2026-03-31T21:25:36 EDT" duration-ms="3502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:driverFactory.AppTest@7a4ccb53]" started-at="2026-03-31T21:25:36 EDT" name="setUp" finished-at="2026-03-31T21:25:45 EDT" duration-ms="8379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="supplier_Test()[pri:0, instance:driverFactory.AppTest@7a4ccb53]" started-at="2026-03-31T21:25:45 EDT" name="supplier_Test" finished-at="2026-03-31T21:26:39 EDT" duration-ms="54572" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows in supplier sheet  5]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000006237    Supplier-00000006237]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000006238    Supplier-00000006238]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000006239    Supplier-00000006239]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000006240    Supplier-00000006240]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000006241    Supplier-00000006241]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- supplier_Test -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:driverFactory.AppTest@7a4ccb53]" started-at="2026-03-31T21:26:39 EDT" name="teardown" finished-at="2026-03-31T21:26:43 EDT" duration-ms="3478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- driverFactory.AppTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
